@@ -1,0 +1,162 @@
+<Study xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" EDCStudyID="DLABC011" System="DataLabs"
+    IMPACTMonitoringDocCode="10.2.1" IMPACTStudyID="123456"
+    InFormAdapterURL="https://edc-prod.calyx.ai/live_XLK071/ " EDCStudyVersion="xxxxxxx"
+    EDCSiteNameFormat="CTMSSiteReference">
+    <VisitDesign>
+        <Visit IMPACTVisitID="SCREEN" EDCVisitID="Common Patient Visit" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="NoteDate" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK0" EDCVisitID="Common" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="SeverityIndex" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK4" EDCVisitID="LABRNG" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="RiskFactor" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK6" EDCVisitID="SCREEN" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="Condition" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK8" EDCVisitID="WEEK0" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="SessionDate" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK12" EDCVisitID="WEEK4" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ResponseRate" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK14" EDCVisitID="WEEK6" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="TestType" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK16" EDCVisitID="WEEK8" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="TestDate" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK20" EDCVisitID="EOT" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="FormID" />
+        </Visit>
+        <Visit IMPACTVisitID="WEEK22" EDCVisitID="COWEEK0" Repeating="N">
+            <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="EntryScore" />
+        </Visit>
+    </VisitDesign>
+    <SubjectAttributes>
+        <Attribute IMPACTAttributeID="UniqueNumber" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="PatientScreeningID" />
+        <Attribute IMPACTAttributeID="TransferSubjectTriggerField" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="PatientScreeningID" />
+        <Attribute IMPACTAttributeID="RandomizationNumber" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="RandomizationNo" />
+        <Attribute IMPACTAttributeID="RandomizationDate" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="RandomizationDate" />
+        <Attribute IMPACTAttributeID="ICFDate" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="InformedConsentDate" />
+        <Attribute IMPACTAttributeID="StudyWithdrawalDate" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="StudyWithdrawalDate" />
+        <Attribute IMPACTAttributeID="StudyWithdrawalDesc" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="StudyWithdrawalDesc" />
+        <Attribute IMPACTAttributeID="StudyWithdrawalReason" EDCVisitID="Common Patient Visit"
+            EDCAttributeID="StudyWithdrawalReason">
+            <Value>
+                <IMPACTValue>aesae__c</IMPACTValue>
+                <EDCValue>ADVERSE EVENT</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>death__c</IMPACTValue>
+                <EDCValue>DEATH</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>lost_to_followup__c</IMPACTValue>
+                <EDCValue>LOST TO FOLLOW-UP</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>other__c</IMPACTValue>
+                <EDCValue>OTHER</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>investigator_decision__c</IMPACTValue>
+                <EDCValue>PHYSICIAN DECISION</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>eligibility_violation__c</IMPACTValue>
+                <EDCValue>PROTOCOL DEVIATION</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>screening_failure__c</IMPACTValue>
+                <EDCValue>INCLUSION/EXCLUSION CRITERIA NOT MET</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>sponsor_decision__c</IMPACTValue>
+                <EDCValue>STUDY TERMINATED BY SPONSOR</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>withdrawn_consent__c</IMPACTValue>
+                <EDCValue>WITHDRAWAL BY PARENT/GUARDIAN</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>withdrawn_consent__c</IMPACTValue>
+                <EDCValue>WITHDRAWAL BY SUBJECT</EDCValue>
+            </Value>
+        </Attribute>
+    </SubjectAttributes>
+    <SAEAttributes>
+        <Attribute IMPACTAttributeID="Description" EDCVisitID="SAE Visit"
+            EDCAttributeID="SAEDescription" />
+        <Attribute IMPACTAttributeID="SubjectWithdrawnDueToEvent" EDCVisitID="SAE Visit"
+            EDCAttributeID="SubjectWithdrawnDueToEvent"> </Attribute>
+        <Attribute IMPACTAttributeID="OnsetDate" EDCVisitID="SAE Visit"
+            EDCAttributeID="SAEOnsetDate" />
+        <Attribute IMPACTAttributeID="ResolvedDate" EDCVisitID="SAE Visit"
+            EDCAttributeID="SAEResolvedDate" />
+        <Attribute IMPACTAttributeID="Outcome" EDCVisitID="SAE Visit" EDCAttributeID="SAEOutcome">
+            <Value>
+                <IMPACTValue>ON</IMPACTValue>
+                <EDCValue>NOT RECOVERED/NOT RESOLVED</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>ON</IMPACTValue>
+                <EDCValue>RECOVERING/RESOLVING</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>ON</IMPACTValue>
+                <EDCValue>UNKNOWN</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>RS</IMPACTValue>
+                <EDCValue>RECOVERED/RESOLVED</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>RS</IMPACTValue>
+                <EDCValue>RECOVERED/RESOLVED WITH SEQUELAE</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>RS</IMPACTValue>
+                <EDCValue>FATAL</EDCValue>
+            </Value>
+        </Attribute>
+        <Attribute IMPACTAttributeID="OutcomeDetail" EDCVisitID="SAE Visit"
+            EDCAttributeID="SAEOutcomeDetail">
+            <Value>
+                <IMPACTValue>DE</IMPACTValue>
+                <EDCValue>FATAL</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>RE</IMPACTValue>
+                <EDCValue>RECOVERED/RESOLVED</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>RS</IMPACTValue>
+                <EDCValue>RECOVERED/RESOLVED WITH SEQUELAE</EDCValue>
+            </Value>
+        </Attribute>
+        <Attribute IMPACTAttributeID="IRBNotifiedDate" EDCVisitID="SAE Visit"
+            EDCAttributeID="IRBNotifiedDate" />
+        <Attribute IMPACTAttributeID="ParexelNotifiedDate" EDCVisitID="SAE Visit"
+            EDCAttributeID="CompanyNotifiedDate" />
+        <Attribute IMPACTAttributeID="SeriousEventFlag" EDCVisitID="SAE Visit"
+            EDCAttributeID="SAESeriousEventFlag">
+            <Value>
+                <IMPACTValue>Y</IMPACTValue>
+                <EDCValue>Y</EDCValue>
+            </Value>
+            <Value>
+                <IMPACTValue>N</IMPACTValue>
+                <EDCValue>N</EDCValue>
+            </Value>
+        </Attribute>
+    </SAEAttributes>
+</Study>
