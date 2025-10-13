@@ -14,7 +14,7 @@
 /* Card analytics style */
 .analytics-card {
   border-radius: 12px;
-  box-shadow: 0 8px 24px rgb(70, 160, 25);
+  box-shadow: 0 8px 24px rgb(213, 220, 187);
   border: none;
   background-color: #e8eaff;
   color: #317e1a;
@@ -34,7 +34,7 @@
 
 /* Fancy tables */
 .fancy-table .ant-table-thead > tr > th {
-  background: linear-gradient(90deg, #7cdb00ff, #7cdb00ff);
+  background: linear-gradient(90deg, rgb(182, 219, 33), rgb(182, 219, 33));
   color: #fff;
   font-weight: 700;
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -72,8 +72,8 @@
 
 /* Buttons */
 .ant-btn-primary {
-  background-color: #7dcb00;
-  border-color: #7dcb00;
+  background-color: #b4db25;
+  border-color: #b8dc29;
   box-shadow: 0 6px 14px rgb(192, 192, 192);
   border-radius: 10px;
   font-weight: 600;
@@ -81,9 +81,9 @@
 }
 
 .ant-btn-primary:hover {
-  background-color: #64d34e;
-  border-color: #64d34e;
-  box-shadow: 0 8px 18px rgba(112, 236, 55, 0.904);
+  background-color: #b4db25;
+  border-color: #b4db25;
+  box-shadow: 0 8px 18px rgba(182, 219, 33);
   cursor: pointer;
 }
 

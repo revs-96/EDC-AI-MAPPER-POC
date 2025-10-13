@@ -62,7 +62,7 @@ const ModelTrainer = ({
           <Button type="primary" onClick={handleTrain}
             loading={loading}
             disabled={!odmProps.fileList.length || !viewProps.fileList.length}
-            style={{ backgroundColor: '#7cdb00ff', borderColor: '#57ad68' }}>
+            style={{ backgroundColor: '#b4db25', borderColor: '#a7d10dff' }}>
             Start Training
           </Button>
           <Button onClick={clearFiles} style={{ backgroundColor: '#eaeaea', color: "#333" }}>

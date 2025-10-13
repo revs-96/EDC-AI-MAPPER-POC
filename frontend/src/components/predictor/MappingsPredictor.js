@@ -87,7 +87,7 @@ const MappingsPredictor = ({
           </Button>
         </Upload>
         <Button icon={<SearchOutlined />} type="primary" disabled={!testProps.fileList.length || !modelReady}
-          onClick={handlePredict} loading={loading} style={{ backgroundColor: "#7cdb00ff", borderColor: "#57ad68" }}>
+          onClick={handlePredict} loading={loading} style={{ backgroundColor: "#b6db30ff", borderColor: "#57ad68" }}>
           Predict Mappings
         </Button>
         <Tooltip title={modelReady ? 'Model available' : 'No model trained'}>

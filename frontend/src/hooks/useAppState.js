@@ -3,7 +3,7 @@ import { message } from 'antd';
 
 export const useAppState = () => {
   const [collapsed, setCollapsed] = useState(false);
-  const [selectedMenu, setSelectedMenu] = useState('knowledge');
+  const [selectedMenu, setSelectedMenu] = useState('dashboard');
   const [modelReady, setModelReady] = useState(false);
   const [loading, setLoading] = useState(false);
   const [statusMsg, setStatusMsg] = useState('No model loaded');

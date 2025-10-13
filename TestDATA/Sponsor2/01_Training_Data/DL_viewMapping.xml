@@ -154,13 +154,13 @@
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
 </Visit>
 <Visit IMPACTVisitID="EOT" EDCVisitID="EOT" Repeating="N">
-<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
+<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="SeverityIndex"/>
 </Visit>
 <Visit IMPACTVisitID="COELIG" EDCVisitID="COELIG" Repeating="N">
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
 </Visit>
 <Visit IMPACTVisitID="COWK0" EDCVisitID="COWEEK0" Repeating="N">
-<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
+<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="Diagnosis"/>
 </Visit>
 <Visit IMPACTVisitID="COWK4" EDCVisitID="COWEEK4" Repeating="N">
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
@@ -199,7 +199,7 @@
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
 </Visit>
 <Visit IMPACTVisitID="RETWK0" EDCVisitID="RETWEEK0" Repeating="N">
-<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
+<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="HealthScore"/>
 </Visit>
 <Visit IMPACTVisitID="RETWK4" EDCVisitID="RETWEEK4" Repeating="N">
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
@@ -217,7 +217,7 @@
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
 </Visit>
 <Visit IMPACTVisitID="RETWK16" EDCVisitID="RETWEEK16" Repeating="N">
-<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>
+<Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="TreatmentPlan"/>
 </Visit>
 <Visit IMPACTVisitID="RETWK20" EDCVisitID="RETWEEK20" Repeating="N">
 <Attribute IMPACTAttributeID="ActualVisitDate" EDCAttributeID="ActualDate"/>

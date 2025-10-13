@@ -181,7 +181,7 @@ async def train(
 
 @app.post("/predict/{sponsor_id}/")
 async def predict(
-    sponsor_id: str = Path(...), 
+    sponsor_id: str = Path(...),
     testodm: UploadFile = File(...)
 ):
     model = ensure_model_loaded(sponsor_id)
@@ -197,27 +197,33 @@ async def predict(
     try:
         from mapping_utils import parse_odm_file
         odm_mappings = parse_odm_file(test_path)
-        result = predict_mappings(model, test_path)
+        mapped_results = predict_mappings(model, test_path)
 
         db = _load_db(sponsor_id)
-        user_mappings = db.get("user_corrected", [])
+        user_corrections = db.get("user_corrected", [])
 
-        # Merge predicted and user mappings
-        all_mapped = result + user_mappings
+        # Merge mapped results and user corrections, with user corrections taking precedence
+        all_mapped = user_corrections + mapped_results
 
-        # Deduplicate by (StudyEventOID, ItemOID)
-        mapped_set = set()
-        mapped_unique = []
+        # Deduplicate mapped list first, preserve order
+        unique_mapped = []
+        seen = set()
         for m in all_mapped:
             key = (m.get("StudyEventOID"), m.get("ItemOID"))
-            if key not in mapped_set:
-                mapped_set.add(key)
-                mapped_unique.append(m)
+            if key not in seen:
+                unique_mapped.append(m)
+                seen.add(key)
 
-        # Only ODM entries whose (StudyEventOID, ItemOID) are NOT mapped
+        # Build mapped sets
+        mapped_keys = set((m["StudyEventOID"], m["ItemOID"]) for m in unique_mapped if m.get("StudyEventOID") and m.get("ItemOID"))
+        mapped_study_events = set(m["StudyEventOID"] for m in unique_mapped if m.get("StudyEventOID"))
+
+        # Items from ODM that are NOT mapped
+        # Additionally, if a StudyEventOID appears in mapped, exclude it entirely from unmapped list
         unmapped = [
             entry for entry in odm_mappings
-            if (entry["StudyEventOID"], entry["ItemOID"]) not in mapped_set
+            if (entry["StudyEventOID"], entry["ItemOID"]) not in mapped_keys
+            and entry["StudyEventOID"] not in mapped_study_events
         ]
 
     except ET.ParseError as e:
@@ -232,14 +238,13 @@ async def predict(
 
     db["activities"].insert(0, {
         "time": datetime.utcnow().isoformat(),
-        "msg": f"Predicted mappings for {testodm.filename} ({len(mapped_unique)} mapped)"
+        "msg": f"Predicted mappings for {testodm.filename} ({len(unique_mapped)} mapped)"
     })
     _save_db(sponsor_id, db)
     return {
-        "mapped": mapped_unique,
+        "mapped": unique_mapped,
         "unmapped": unmapped
     }
-
 @app.post("/validate/{sponsor_id}/")
 async def validate(
     sponsor_id: str = Path(...), 
