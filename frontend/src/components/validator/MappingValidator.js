@@ -44,7 +44,7 @@ const MappingValidator = ({
           </Button>
         </Upload>
         <Button type="primary" icon={<CheckCircleOutlined />} disabled={!userViewmapProps.fileList.length || !modelReady}
-          loading={loading} onClick={handleValidate} style={{ background: "#7cdb00ff", borderColor: "#57ad68" }}>
+          loading={loading} onClick={handleValidate} style={{ background: "#b4db25", borderColor: "#57ad68" }}>
           Start Validation
         </Button>
         <Button onClick={clearValidation} style={{ background: "#eaeaea", color: "#333" }}>Clear</Button>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ODM Originator="DataLabs Version 4.6b" SourceSystemVersion="1.0.3" Id="222"
+    xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#">
+    <AdminData>
+        <Location OID="35" Name="Default" Mnemonic="41002" LocationType="Site" />
+    </AdminData>
+    <ClinicalData StudyOID="DLABC011">
+        <SubjectData SubjectKey="11">
+            <SiteRef LocationOID="35" />
+            <StudyEventData StudyEventOID="Common Patient Visit" StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="4005" ItemOID="RandomizationNo" />
+                        <ItemData Value="4100499" ItemOID="PatientEnrollID" />
+                        <ItemData Value="2021-02-08T00:00:00.0000000Z" ItemOID="InformedConsentDate" />
+                        <ItemData Value="2021-02-10T00:00:00.0000000Z" ItemOID="RandomizationDate" />
+                        <ItemData Value="4100205" ItemOID="PatientScreeningID" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="WEEK108" StudyEventRepeatKey="WEEK108-6246"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="2023-03-21T00:00:00.0000000Z" ItemOID="UnMappedTestItemOID" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="WEEK112" StudyEventRepeatKey="WEEK112-6277"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="2023-04-19T00:00:00.0000000Z" ItemOID="ActualDate" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="WEEK116" StudyEventRepeatKey="WEEK116-6278"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="2023-05-17T00:00:00.0000000Z" ItemOID="ActualDate" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="EOT" StudyEventRepeatKey="EOT-6247" StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="2023-09-08T00:00:00.0000000Z" ItemOID="SeverityIndex" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COELIG" StudyEventRepeatKey="COELIG-6248"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK0" StudyEventRepeatKey="COWEEK0-6249"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="2023-08-07T00:00:00.0000000Z" ItemOID="Diagnosis" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK14" StudyEventRepeatKey="COWEEK14-6254"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK16" StudyEventRepeatKey="COWEEK16-6255"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK20" StudyEventRepeatKey="COWEEK20-6256"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK22" StudyEventRepeatKey="COWEEK22-6257"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK24" StudyEventRepeatKey="COWEEK24-6258"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COWEEK28" StudyEventRepeatKey="COWEEK28-6259"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="COEOT" StudyEventRepeatKey="COEOT-6260"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="RETWEEK276" StudyEventRepeatKey="RETWEEK276-37340"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="RETWEEK288" StudyEventRepeatKey="RETWEEK288-37341"
+                StudyEventIndex="1">
+                <FormData FormOID="Default">
+                    <ItemGroupData ItemGroupOID="Default" />
+                </FormData>
+            </StudyEventData>
+            <StudyEventData StudyEventOID="SAE Visit" StudyEventIndex="1">
+                <FormData Deleted="No" FormOID="Default" FormRepeatKey="4">
+                    <ItemGroupData ItemGroupOID="Default">
+                        <ItemData Value="Recovered or Resolved" ItemOID="SAEOutcomeLabel" />
+                        <ItemData Value="2023-02-01T00:00:00.0000000Z" ItemOID="SAEOnsetDate" />
+                        <ItemData Value="2023-02-04T00:00:00.0000000Z" ItemOID="SAEResolvedDate" />
+                        <ItemData Value="Yes" ItemOID="SAESeriousEventLabel" />
+                        <ItemData Value="Lt Ovary cyst worsening" ItemOID="SAEDescription" />
+                        <ItemData Value="Common" ItemOID="EventID" />
+                        <ItemData Value="Y" ItemOID="SAESeriousEventFlag" />
+                        <ItemData Value="Recovered or Resolved" ItemOID="SAEOutcomeDetailLabel" />
+                        <ItemData Value="RECOVERED/RESOLVED" ItemOID="SAEOutcomeDetail" />
+                        <ItemData Value="RECOVERED/RESOLVED" ItemOID="SAEOutcome" />
+                    </ItemGroupData>
+                </FormData>
+            </StudyEventData>
+        </SubjectData>
+    </ClinicalData>
+</ODM>
